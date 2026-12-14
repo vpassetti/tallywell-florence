@@ -1,0 +1,151 @@
+{
+  "id": "florence-2-base-ft-v1",
+  "repo": "onnx-community/Florence-2-base-ft",
+  "local": "/models/florence-2-base-ft-v1/",
+  "partBytes": 47185920,
+  "shared": [
+    {
+      "path": "added_tokens.json",
+      "bytes": 22410,
+      "parts": [
+        "added_tokens.json"
+      ]
+    },
+    {
+      "path": "config.json",
+      "bytes": 5432,
+      "parts": [
+        "config.json"
+      ]
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 292,
+      "parts": [
+        "generation_config.json"
+      ]
+    },
+    {
+      "path": "merges.txt",
+      "bytes": 456318,
+      "parts": [
+        "merges.txt"
+      ]
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 2673,
+      "parts": [
+        "preprocessor_config.json"
+      ]
+    },
+    {
+      "path": "special_tokens_map.json",
+      "bytes": 146627,
+      "parts": [
+        "special_tokens_map.json"
+      ]
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 2297961,
+      "parts": [
+        "tokenizer.json"
+      ]
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 197658,
+      "parts": [
+        "tokenizer_config.json"
+      ]
+    },
+    {
+      "path": "vocab.json",
+      "bytes": 1099884,
+      "parts": [
+        "vocab.json"
+      ]
+    }
+  ],
+  "variants": {
+    "gpu": {
+      "dtype": "q4f16",
+      "device": "webgpu",
+      "bytes": 227675889,
+      "files": [
+        {
+          "path": "onnx/decoder_model_merged_q4f16.onnx",
+          "bytes": 56543716,
+          "parts": [
+            "onnx/decoder_model_merged_q4f16.onnx.part00",
+            "onnx/decoder_model_merged_q4f16.onnx.part01"
+          ]
+        },
+        {
+          "path": "onnx/encoder_model_q4f16.onnx",
+          "bytes": 25705965,
+          "parts": [
+            "onnx/encoder_model_q4f16.onnx"
+          ]
+        },
+        {
+          "path": "onnx/vision_encoder_q4f16.onnx",
+          "bytes": 62416644,
+          "parts": [
+            "onnx/vision_encoder_q4f16.onnx.part00",
+            "onnx/vision_encoder_q4f16.onnx.part01"
+          ]
+        },
+        {
+          "path": "onnx/embed_tokens_q4f16.onnx",
+          "bytes": 78780309,
+          "parts": [
+            "onnx/embed_tokens_q4f16.onnx.part00",
+            "onnx/embed_tokens_q4f16.onnx.part01"
+          ]
+        }
+      ]
+    },
+    "wasm": {
+      "dtype": "q4",
+      "device": "wasm",
+      "bytes": 337478428,
+      "files": [
+        {
+          "path": "onnx/decoder_model_merged_q4.onnx",
+          "bytes": 64393474,
+          "parts": [
+            "onnx/decoder_model_merged_q4.onnx.part00",
+            "onnx/decoder_model_merged_q4.onnx.part01"
+          ]
+        },
+        {
+          "path": "onnx/encoder_model_q4.onnx",
+          "bytes": 30058778,
+          "parts": [
+            "onnx/encoder_model_q4.onnx"
+          ]
+        },
+        {
+          "path": "onnx/vision_encoder_q4.onnx",
+          "bytes": 81236858,
+          "parts": [
+            "onnx/vision_encoder_q4.onnx.part00",
+            "onnx/vision_encoder_q4.onnx.part01"
+          ]
+        },
+        {
+          "path": "onnx/embed_tokens_q4.onnx",
+          "bytes": 157560063,
+          "parts": [
+            "onnx/embed_tokens_q4.onnx.part00",
+            "onnx/embed_tokens_q4.onnx.part01",
+            "onnx/embed_tokens_q4.onnx.part02",
+            "onnx/embed_tokens_q4.onnx.part03"
+          ]
+        }
+      ]
+    }
+  }
+}
